@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOKA — Café Artesanal</title>
+<meta name="description" content="Café que desperta cada detalhe. Grãos selecionados e torrados artesanalmente em micro-lotes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="logo">MOKA</a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio" class="active">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <a href="#contato" class="btn btn-solid header-cta">Reservar Mesa</a>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#inicio">Início</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+    <a href="#contato" class="btn btn-solid">Reservar Mesa</a>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow">Grãos Especiais · Micro-Lotes</div>
+      <h1 class="hero-title">Café que desperta cada <em>detalhe.</em></h1>
+      <p class="hero-sub">Grãos selecionados e torrados artesanalmente para uma experiência única de sabor e aroma. Uma viagem sensorial em cada xícara.</p>
+
+      <div class="hero-btns">
+        <a href="#cardapio" class="btn btn-solid">Ver Cardápio</a>
+        <a href="#sobre" class="btn btn-outline">Nossa História</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>88+</strong>
+          <span>SCAA Pontuação</span>
+        </div>
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Arábica</span>
+        </div>
+        <div class="stat">
+          <strong>Fresh</strong>
+          <span>Roast Semanal</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <img src="assets/images/hero-cup-top.jpg" alt="Xícara de café vista de cima, com grãos de café espalhados sobre madeira" loading="eager">
+      <div class="tag-float">✦ Torra 100% Artesanal</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CARDÁPIO ===================== -->
+<section class="menu-section" id="cardapio">
+  <div class="container">
+    <div class="section-title">
+      <div class="eyebrow">Nossa Seleção</div>
+      <h2>Favoritos da Casa</h2>
+    </div>
+
+    <div class="pills" role="tablist" aria-label="Categorias do cardápio">
+      <a href="#quentes" class="pill">Quentes</a>
+      <a href="#frios" class="pill">Frios</a>
+      <a href="#doces" class="pill">Doces</a>
+    </div>
+
+    <!-- QUENTES -->
+    <h3 class="category-label" id="quentes">Quentes</h3>
+    <div class="cards-grid" data-panel="quentes">
+      <article class="menu-card">
+        <div class="card-photo">
+          <img src="assets/images/espresso-cremoso.jpg" alt="Espresso Cremoso" loading="lazy">
+          <span class="rating">★ 4.9</span>
+        </div>
+        <div class="card-info">
+          <h3>Espresso Cremoso</h3>
+          <p>Intenso e encorpado, puro sabor</p>
+          <div class="card-footer">
+            <span class="price">R$ 14,90</span>
+            <button class="add-btn" aria-label="Adicionar Espresso Cremoso">+</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="card-photo">
+          <img src="assets/images/latte-caramelizado.jpg" alt="Latte Caramelizado" loading="lazy">
+          <span class="rating">★ 4.8</span>
+        </div>
+        <div class="card-info">
+          <h3>Latte Caramelizado</h3>
+          <p>Suave com toque de caramelo artesanal</p>
+          <div class="card-footer">
+            <span class="price">R$ 18,90</span>
+            <button class="add-btn" aria-label="Adicionar Latte Caramelizado">+</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="card-photo">
+          <img src="assets/images/cappuccino-classico.jpg" alt="Cappuccino Clássico" loading="lazy">
+          <span class="rating">★ 4.7</span>
+        </div>
+        <div class="card-info">
+          <h3>Cappuccino Clássico</h3>
+          <p>Espuma aveludada e equilíbrio perfeito</p>
+          <div class="card-footer">
+            <span class="price">R$ 16,90</span>
+            <button class="add-btn" aria-label="Adicionar Cappuccino Clássico">+</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- FRIOS -->
+    <h3 class="category-label" id="frios">Frios</h3>
+    <div class="cards-grid" data-panel="frios">
+      <article class="menu-card">
+        <div class="card-photo">
+          <img src="assets/images/iced-latte.jpg" alt="Iced Latte" loading="lazy">
+          <span class="rating">★ 4.8</span>
+        </div>
+        <div class="card-info">
+          <h3>Iced Latte</h3>
+          <p>Refrescante com camadas de café e leite</p>
+          <div class="card-footer">
+            <span class="price">R$ 19,90</span>
+            <button class="add-btn" aria-label="Adicionar Iced Latte">+</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="card-photo">
+          <img src="assets/images/cold-brew.jpg" alt="Cold Brew" loading="lazy">
+          <span class="rating">★ 4.7</span>
+        </div>
+        <div class="card-info">
+          <h3>Cold Brew</h3>
+          <p>Extraído a frio por 12 horas</p>
+          <div class="card-footer">
+            <span class="price">R$ 17,90</span>
+            <button class="add-btn" aria-label="Adicionar Cold Brew">+</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="card-photo">
+          <img src="assets/images/frappe-caramelo.jpg" alt="Frappé de Caramelo" loading="lazy">
+          <span class="rating">★ 4.9</span>
+        </div>
+        <div class="card-info">
+          <h3>Frappé de Caramelo</h3>
+          <p>Cremoso com chantilly e calda artesanal</p>
+          <div class="card-footer">
+            <span class="price">R$ 21,90</span>
+            <button class="add-btn" aria-label="Adicionar Frappé de Caramelo">+</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DOCES -->
+    <h3 class="category-label" id="doces">Doces</h3>
+    <div class="cards-grid" data-panel="doces">
+      <article class="menu-card">
+        <div class="card-photo">
+          <img src="assets/images/brownie-nozes.jpg" alt="Brownie com Nozes" loading="lazy">
+          <span class="rating">★ 4.9</span>
+        </div>
+        <div class="card-info">
+          <h3>Brownie com Nozes</h3>
+          <p>Massa densa com nozes crocantes</p>
+          <div class="card-footer">
+            <span class="price">R$ 12,90</span>
+            <button class="add-btn" aria-label="Adicionar Brownie com Nozes">+</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="card-photo">
+          <img src="assets/images/cheesecake-frutas.jpg" alt="Cheesecake de Frutas Vermelhas" loading="lazy">
+          <span class="rating">★ 4.8</span>
+        </div>
+        <div class="card-info">
+          <h3>Cheesecake de Frutas Vermelhas</h3>
+          <p>Base amanteigada com frutas frescas</p>
+          <div class="card-footer">
+            <span class="price">R$ 16,90</span>
+            <button class="add-btn" aria-label="Adicionar Cheesecake de Frutas Vermelhas">+</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card">
+        <div class="card-photo">
+          <img src="assets/images/cookie-recheado.jpg" alt="Cookie Recheado" loading="lazy">
+          <span class="rating">★ 4.7</span>
+        </div>
+        <div class="card-info">
+          <h3>Cookie Recheado</h3>
+          <p>Crocante por fora, macio por dentro</p>
+          <div class="card-footer">
+            <span class="price">R$ 9,90</span>
+            <button class="add-btn" aria-label="Adicionar Cookie Recheado">+</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="menu-cta">
+      <a href="#" class="btn btn-outline">Ver Cardápio Completo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SOBRE A MOKA ===================== -->
+<section class="about-section" id="sobre">
+  <div class="container about-inner">
+    <div class="about-photo">
+      <img src="assets/images/about-barista.jpg" alt="Barista preparando café artesanal no balcão da Moka" loading="lazy">
+    </div>
+
+    <div class="about-copy">
+      <div class="eyebrow">Nossa História</div>
+      <h2>Sobre a Moka</h2>
+      <p>A Moka nasceu da paixão por transformar grãos selecionados em experiências memoráveis. Cada xícara carrega cuidado artesanal, da torrefação ao preparo, para entregar sabor autêntico e aconchego em cada visita.</p>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <strong>8+</strong>
+          <span>Anos de Experiência</span>
+        </div>
+        <div class="stat-card">
+          <strong>15+</strong>
+          <span>Grãos Selecionados</span>
+        </div>
+        <div class="stat-card">
+          <strong>30K+</strong>
+          <span>Clientes Satisfeitos</span>
+        </div>
+        <div class="stat-card">
+          <strong>4.9</strong>
+          <span>Avaliação Média</span>
+        </div>
+      </div>
+
+      <a href="#" class="btn btn-outline">Conheça Nossa História →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DEPOIMENTOS ===================== -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-title">
+      <div class="eyebrow">Depoimentos</div>
+      <h2>O Que Dizem Sobre Nós</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <blockquote class="testimonial-card">
+        <span class="quote-mark">“</span>
+        <p>O melhor café que já experimentei. O sabor é incrível e o clima é encantador.</p>
+        <footer>
+          <cite>— Ana Paula</cite>
+          <div class="stars">★★★★★</div>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card">
+        <span class="quote-mark">“</span>
+        <p>Cada visita é uma experiência única. Recomendo demais.</p>
+        <footer>
+          <cite>— Carlos Eduardo</cite>
+          <div class="stars">★★★★★</div>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card">
+        <span class="quote-mark">“</span>
+        <p>Baristas profissionais e qualidade premium. A Moka nunca decepciona.</p>
+        <footer>
+          <cite>— Beatriz Lima</cite>
+          <div class="stars">★★★★★</div>
+        </footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA FINAL ===================== -->
+<section class="cta-section" id="contato">
+  <div class="container">
+    <div class="cta-banner">
+      <img src="assets/images/cta-background.jpg" alt="Café com leite em taça, ambiente aconchegante" class="cta-bg" loading="lazy">
+      <div class="cta-overlay"></div>
+      <div class="cta-content">
+        <h2>Pronto para Sua<br>Xícara Perfeita?</h2>
+        <p>Peça agora e aproveite café premium entregue com todo cuidado até você.</p>
+        <a href="#" class="btn btn-solid">Fazer Pedido →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RODAPÉ ===================== -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="logo">MOKA</div>
+      <p>Café artesanal preparado com paixão e qualidade para verdadeiros apreciadores.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">◎</a>
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="WhatsApp">☏</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Links Rápidos</h4>
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Cardápio</h4>
+      <a href="#cardapio">Quentes</a>
+      <a href="#cardapio">Frios</a>
+      <a href="#cardapio">Doces</a>
+      <a href="#cardapio">Promoções</a>
+    </div>
+
+    <div class="footer-col footer-newsletter">
+      <h4>Newsletter</h4>
+      <p>Receba novidades e ofertas exclusivas</p>
+      <form class="newsletter-form" onsubmit="return false;">
+        <input type="email" placeholder="Seu e-mail" required>
+        <button type="submit" aria-label="Inscrever">→</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 MOKA. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
